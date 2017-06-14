@@ -13,14 +13,14 @@ npm install haml-haml-loader --save-dev
 
 Then under your module rules in the webpack.config.js file add the following rule:
 
-`module: {`
-  `rules: [`
-    `...`
-    `{`
-      `test: /\.haml$/, `
-      `loaders: ['haml-haml-loader']`
-    `},`
-    `...`
+module: {
+  rules: [
+    ...
+    {
+      test: /\.haml$/,
+      loaders: ['haml-haml-loader']
+    },
+    ...
 
 Then set templateUrl in app.component.ts to 
 `templateUrl: './app.component.haml',`
