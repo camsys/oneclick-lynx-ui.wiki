@@ -7,6 +7,22 @@ then type <br>
 Followed instructions here: 
 https://stackoverflow.com/questions/41834019/angular2-with-haml<br>
 `````ng eject````` <br>
+You should get the following message
+========================================================================================== <br>
+Ejection was successful. <br>
+ <br>
+To run your builds, you now need to do the following commands: <br>
+   - "npm run build" to build. <br>
+   - "npm run test" to run unit tests. <br>
+   - "npm start" to serve the app using webpack-dev-server. <br>
+   - "npm run e2e" to run protractor. <br>
+ <br>
+Running the equivalent CLI commands will result in an error. <br>
+ <br>
+========================================================================================== <br>
+Some packages were added. Please run "npm install". <br>
+run <br>
+`````npm install`````
 ^^^^ to allow access to webpack.config.js
 
 `````npm install haml-haml-loader --save-dev`````
